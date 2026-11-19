@@ -20,6 +20,12 @@ My planned enhancements will focus on three areas:
 
 As I complete these enhancements, I will update this portfolio with my original and improved code, written reflections, and code review video. 
 
+# Code Review
+
+My CS-499 code review walks through the original Travlr Getaways application, identifies areas for improvement, and explains the enhancements planned for software design and engineering, algorithms and data structures, and databases.
+
+[Watch My CS-499 Code Review Video](https://youtu.be/d36MQfsnhnU)
+
 # GitHub Projects
 
 You can view my programming projects on my [GitHub Profile](https://github.com/SRuiz126)
