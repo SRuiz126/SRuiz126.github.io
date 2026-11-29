@@ -26,6 +26,32 @@ My CS-499 code review walks through the original Travlr Getaways application, id
 
 [Watch My CS-499 Code Review Video](https://youtu.be/d36MQfsnhnU)
 
+## Enhancement One: Software Design and Engineering
+
+**Artifact:** Travlr Getaways (CS-465 Full Stack Development I)
+
+For this enhancement, I focused on improving the functionality,
+reliability, and usability of the Travlr Getaways administrative
+application.
+
+### Improvements
+
+- Added trip deletion with a confirmation message.
+- Improved input validation for adding and editing trips.
+- Added clearer success and error messages.
+- Implemented backend duplicate trip code prevention.
+- Tested application functionality and authenticated API requests.
+
+These improvements demonstrate my software engineering,
+problem-solving, troubleshooting, and security skills.
+
+### Artifact and Narrative
+
+- [Original Source Code (ZIP)](Travlr%20enhancement%201Original.zip)
+- [Enhanced Source Code (ZIP)](Travlr%20enhancement%201%20Enhanced.zip)
+- [Enhancement One Narrative (Word)](Enhancement%20One%20Narrative.docx)
+
+
 # GitHub Projects
 
 You can view my programming projects on my [GitHub Profile](https://github.com/SRuiz126)
