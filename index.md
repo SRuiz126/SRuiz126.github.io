@@ -51,6 +51,34 @@ problem-solving, troubleshooting, and security skills.
 - [Enhanced Source Code (ZIP)](Travlr%20enhancement%201%20Enhanced.zip)
 - [Enhancement One Narrative (Word)](Enhancement%20One%20Narrative.docx)
 
+## Enhancement Two: Algorithms and Data Structures
+
+**Artifact:** Travlr Getaways (CS-465 Full Stack Development I)
+
+For this enhancement, I focused on improving the efficiency,
+functionality, and usability of the Travlr Getaways administrative
+application through algorithms and data structures.
+
+### Improvements
+
+- Implemented case insensitive trip search.
+- Added maximum budget filtering.
+- Implemented numeric price sorting in ascending and descending order.
+- Added relevance scoring to improve search results.
+- Created a reusable TypeScript utility for searching, filtering, and sorting.
+- Tested combined filters and verified existing application functionality.
+
+These improvements demonstrate my algorithm design,
+data structures, problem-solving, and software testing skills.
+
+### Artifact and Narrative
+
+- [Original Source Code (ZIP)](Travlr%20Enhancement%202%20Original.zip)
+- [Enhanced Source Code (ZIP)](Travlr%20Enhancement%202%20Enhanced.zip)
+- [Enhancement Two Narrative (Word)](Enhancement%20Two%20Narrative.docx)
+
+
+
 
 # GitHub Projects
 
