@@ -30,6 +30,8 @@ During my capstone, I created an enhancement plan, recorded a code review, and d
 
 My capstone development was completed independently, but it helped me understand how clear documentation, meaningful code comments, and code reviews can make it easier for other developers to understand and maintain an application.
 
+Although I worked independently on my capstone, receiving feedback from my instructor helped me understand the value of having someone else review my work. Explaining my planned enhancements through my code review gave my instructor an opportunity to evaluate my approach before I moved forward. In a team environment, I would use these same practices by asking for feedback, reviewing other developers' code, and discussing different approaches before making changes. My experience in retail management has also taught me that listening to different perspectives can lead to better decisions, especially when working toward a common goal.
+
 ### Data Structures and Algorithms
 
 Before starting this program, I did not realize how much thought goes into deciding how information should be stored and processed within an application. Throughout my coursework, I learned that there can be several ways to solve the same problem and that some approaches may be more efficient than others.
