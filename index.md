@@ -77,7 +77,34 @@ data structures, problem-solving, and software testing skills.
 - [Enhanced Source Code (ZIP)](Travlr%20Enhancement%202%20Enhanced.zip)
 - [Enhancement Two Narrative (Word)](Enhancement%20Two%20Narrative.docx)
 
+## Enhancement Three: Databases
 
+**Artifact:** Travlr Getaways (CS-465 Full Stack Development I)
+
+For this enhancement, I focused on improving data integrity,
+database functionality, security, and reporting capabilities
+within the Travlr Getaways application.
+
+### Improvements
+
+- Migrated existing trip prices from strings to numeric values.
+- Implemented data validation in Mongoose and MongoDB.
+- Created database migration and validation scripts.
+- Implemented MongoDB aggregation pipelines for trip statistics.
+- Added a reporting dashboard that displays trip and resort statistics.
+- Protected the reporting endpoint using JWT authentication.
+- Improved database seeding and reviewed dependency vulnerabilities.
+- Passed six database validation tests and verified existing application functionality.
+
+These improvements demonstrate my database management,
+data integrity, problem solving, software testing, and
+security skills.
+
+### Artifact and Narrative
+
+- [Original Source Code (ZIP)](Travlr%20Enhancement%203%20Original.zip)
+- [Enhanced Source Code (ZIP)](Travlr%20Enhancement%203%20Enhanced.zip)
+- [Enhancement Three Narrative (Word)](Enhancement%20Three%20Narrative.docx)
 
 
 # GitHub Projects
