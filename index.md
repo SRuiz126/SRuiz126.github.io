@@ -1,6 +1,6 @@
 # Computer Science ePortfolio
 
-**Sergio Ruiz | Southern New Hampshire University**
+**Sergio Ruiz — Southern New Hampshire University**
 
 ### Portfolio Navigation
 
